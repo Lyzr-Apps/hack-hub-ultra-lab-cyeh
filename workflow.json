@@ -1,0 +1,72 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Search Query (Location + Domains)",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "Hackathon Search Coordinator",
+        "nodeCategory": "agent",
+        "agent_id": "699ebbbf8ea4061304f00de6",
+        "agent_type": "manager",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.2,
+        "top_p": 1
+      },
+      {
+        "id": "scraper_agent",
+        "type": "Agent",
+        "label": "MLH Scraper Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699ebba5346f4f61f76afc3a",
+        "agent_type": "sub-agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.1,
+        "top_p": 1
+      },
+      {
+        "id": "prioritization_agent",
+        "type": "Agent",
+        "label": "Hackathon Prioritization Agent",
+        "nodeCategory": "agent",
+        "agent_id": "699ebba54105d187aa1a2728",
+        "agent_type": "sub-agent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "temperature": 0.1,
+        "top_p": 1
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Prioritized Hackathon Results",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "manager_agent"
+      },
+      {
+        "source": "manager_agent",
+        "target": "scraper_agent"
+      },
+      {
+        "source": "manager_agent",
+        "target": "prioritization_agent"
+      },
+      {
+        "source": "manager_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

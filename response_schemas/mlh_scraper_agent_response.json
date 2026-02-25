@@ -1,0 +1,50 @@
+{
+  "agent_name": "MLH Scraper Agent",
+  "agent_id": "699ebba5346f4f61f76afc3a",
+  "description": "Fetches and parses hackathon listings from the MLH website, extracting event name, date, location, domains/themes, registration link, and event details",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "hackathons": [
+      {
+        "event_name": "string",
+        "start_date": "string",
+        "end_date": "string",
+        "location": "string",
+        "city": "string",
+        "state": "string",
+        "country": "string",
+        "is_online": "boolean",
+        "domains": [
+          "string"
+        ],
+        "registration_url": "string",
+        "description": "string"
+      }
+    ],
+    "total_count": "number",
+    "source": "string"
+  },
+  "example_response": {
+    "hackathons": [
+      {
+        "event_name": "sample string",
+        "start_date": "sample string",
+        "end_date": "sample string",
+        "location": "sample string",
+        "city": "sample string",
+        "state": "sample string",
+        "country": "sample string",
+        "is_online": false,
+        "domains": [
+          "sample string"
+        ],
+        "registration_url": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "total_count": 0,
+    "source": "sample string"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "agent_name": "Hackathon Search Coordinator",
+  "agent_id": "699ebbbf8ea4061304f00de6",
+  "description": "Coordinates the scraping and prioritization workflow, receives user query (location + domains), routes to sub-agents, and aggregates the final prioritized hackathon list for display",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "nearby_relevant": [
+      {
+        "event_name": "string",
+        "start_date": "string",
+        "end_date": "string",
+        "location": "string",
+        "is_online": "boolean",
+        "domains": [
+          "string"
+        ],
+        "registration_url": "string",
+        "description": "string",
+        "relevance_score": "number"
+      }
+    ],
+    "online_relevant": [
+      {
+        "event_name": "string",
+        "start_date": "string",
+        "end_date": "string",
+        "location": "string",
+        "is_online": "boolean",
+        "domains": [
+          "string"
+        ],
+        "registration_url": "string",
+        "description": "string",
+        "relevance_score": "number"
+      }
+    ],
+    "far_relevant": [
+      {
+        "event_name": "string",
+        "start_date": "string",
+        "end_date": "string",
+        "location": "string",
+        "is_online": "boolean",
+        "domains": [
+          "string"
+        ],
+        "registration_url": "string",
+        "description": "string",
+        "relevance_score": "number"
+      }
+    ],
+    "others": [
+      {
+        "event_name": "string",
+        "start_date": "string",
+        "end_date": "string",
+        "location": "string",
+        "is_online": "boolean",
+        "domains": [
+          "string"
+        ],
+        "registration_url": "string",
+        "description": "string",
+        "relevance_score": "number"
+      }
+    ],
+    "user_location": "string",
+    "selected_domains": [
+      "string"
+    ],
+    "total_results": "number"
+  },
+  "example_response": {
+    "nearby_relevant": [
+      {
+        "event_name": "sample string",
+        "start_date": "sample string",
+        "end_date": "sample string",
+        "location": "sample string",
+        "is_online": false,
+        "domains": [
+          "sample string"
+        ],
+        "registration_url": "sample string",
+        "description": "sample string",
+        "relevance_score": 0
+      }
+    ],
+    "online_relevant": [
+      {
+        "event_name": "sample string",
+        "start_date": "sample string",
+        "end_date": "sample string",
+        "location": "sample string",
+        "is_online": false,
+        "domains": [
+          "sample string"
+        ],
+        "registration_url": "sample string",
+        "description": "sample string",
+        "relevance_score": 0
+      }
+    ],
+    "far_relevant": [
+      {
+        "event_name": "sample string",
+        "start_date": "sample string",
+        "end_date": "sample string",
+        "location": "sample string",
+        "is_online": false,
+        "domains": [
+          "sample string"
+        ],
+        "registration_url": "sample string",
+        "description": "sample string",
+        "relevance_score": 0
+      }
+    ],
+    "others": [
+      {
+        "event_name": "sample string",
+        "start_date": "sample string",
+        "end_date": "sample string",
+        "location": "sample string",
+        "is_online": false,
+        "domains": [
+          "sample string"
+        ],
+        "registration_url": "sample string",
+        "description": "sample string",
+        "relevance_score": 0
+      }
+    ],
+    "user_location": "sample string",
+    "selected_domains": [
+      "sample string"
+    ],
+    "total_results": 0
+  }
+}
